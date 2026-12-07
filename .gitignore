@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager / Xcode
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+
+# Сборка приложения
+dist/
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+.claude/settings.local.json
